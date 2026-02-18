@@ -1,0 +1,4 @@
+** Welcome to the sector-eight wiki!
+Sector Eight is a Pac-Man style game modernized for 2026. It is built with Python 3.14 and Pyglet
+It is licensed under Apache License 2.0.
+Please contribute!
