@@ -1,8 +1,8 @@
-#+BEGIN_EXAMPLE
+
 >>> print('Sector Eight is licensed under Apache License 2.0 '
       'https://www.apache.org/licenses/LICENSE-2.0')
 Sector Eight is licensed under Apache License 2.0 https://www.apache.org/licenses/LICENSE-2.0
 
-#+END_EXAMPLE
+
 
 
